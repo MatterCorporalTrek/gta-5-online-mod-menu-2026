@@ -1,0 +1,7 @@
+[package]
+name = "gta_5_online_mod_menu_2026"
+version = "0.4.3"
+edition = "2021"
+
+[dependencies]
+# page-9das-f837d6
